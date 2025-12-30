@@ -1,0 +1,5 @@
+ddgs==9.10.0
+duckduckgo_search==8.1.1
+langchain-community==0.4.1
+langchain-ollama==1.0.1
+langgraph==1.0.5
