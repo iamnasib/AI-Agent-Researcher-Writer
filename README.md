@@ -5,7 +5,7 @@ This AI Agent project is built using langgraph which helps multiple agents to co
 ## Tech Used:
 
 - DuckDuckGo Seacrh for research
-- Ollama (Locally installed and downloaded llma3.2 model) to generate a blog post based on the topic and Research Data
+- Ollama (Locally installed and downloaded llama3.2 model) to generate a blog post based on the topic and Research Data
 - Langgraph to wire it all together in a single workflow
 
 ## Local Installation and usage:
